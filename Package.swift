@@ -9,9 +9,9 @@ import PackageDescription
 //
 // The two always ship together under one tag: MinuteMaps only works with the MobileCore build it was compiled against.
 // Don't edit `version` or the checksums by hand; scripts/release.sh sets them when it publishes a release.
-let version = "1.8.1"
-let minuteMapsChecksum = "4dd7fdd7cf406f0f9be0107e0d529a2089fc561e73caa06c676ce77df14328b3"
-let mobileCoreChecksum = "83fddf9859c9d06c0f35590fb4ce173e12650281f89294035b44199b1bb63aef"
+let version = "1.9.0"
+let minuteMapsChecksum = "4c841727266fcb3fa1c019c2f3f4ac8f6ae716aea578c8c68edb258f252bc92d"
+let mobileCoreChecksum = "fd3650ad8777c7c70efedc8472a30a202150d19525413be258607c8c2d5d0f21"
 
 let releaseUrl = "https://github.com/MTS-LLC/minutemaps-ios/releases/download/\(version)"
 
